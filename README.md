@@ -18,6 +18,7 @@ no Python, no Docker required, no account. Your data and API keys never leave yo
 
 [**🌐 Website**](https://onyxailabs.me/selflinker/) ·
 [**⬇️ Download**](https://onyxailabs.gumroad.com/l/selflinker) ·
+
 [**▶️ Quick start**](#quick-start) ·
 [**🧪 Verify it yourself**](#verify-it-yourself) ·
 [**🧩 Templates**](#384-templates-29-industries) ·
@@ -331,3 +332,5 @@ model explained: [OPEN-SOURCE.md](OPEN-SOURCE.md).
 Made with care by **Onyx AI Labs** — Muhammad Mohsin, Pakistan 🇵🇰
 
 </div>
+
+V1 only — source-available proof. Website: https://onyxailabs.me/selflinker/ · Gumroad: https://onyxailabs.gumroad.com/l/selflinker
