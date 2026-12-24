@@ -1,15 +1,15 @@
 <div align="center">
 
-# 🔗 SelfLinker
+# 🔗 SelfLinker V1
 
 ### Connect all your apps. Automate locally. No server. No per-task bill.
 
-**Free, local-first workflow automation in a ~609 KB download — zero npm dependencies,
+**Free, local-first workflow automation in a ~0.6 MB download — zero npm dependencies,
 no Python, no Docker required, no account. Your data and API keys never leave your machine.**
 
 [![Node](https://img.shields.io/badge/Node-18%2B-339933?logo=node.js&logoColor=white)](#quick-start)
 [![Dependencies](https://img.shields.io/badge/npm_dependencies-0-brightgreen)](#why-selflinker)
-[![Download size](https://img.shields.io/badge/download-~609_KB-blue)](#why-selflinker)
+[![Download size](https://img.shields.io/badge/download-~0.6_MB-blue)](#why-selflinker)
 [![Community](https://img.shields.io/badge/Community-free_forever-success)](#pricing)
 [![Templates](https://img.shields.io/badge/templates-384-orange)](#384-templates-29-industries)
 [![Connectors](https://img.shields.io/badge/connectors-654-purple)](#connectors--verified-honestly)
@@ -38,7 +38,7 @@ no Python, no Docker required, no account. Your data and API keys never leave yo
 | **Price for local runs** | **$0 forever** (Community core) | Per-task / per-credit billing | $0 license + your server |
 | **Where your data lives** | **Your computer only** | Their cloud | Your server |
 | **Setup** | **Double-click / one command** | Sign up | Docker + SSL + backups |
-| **Download size** | **~609 KB, 0 npm deps** | — (cloud) | Hundreds of MB |
+| **Download size** | **~0.6 MB, 0 npm deps** | — (cloud) | Hundreds of MB |
 | **Built-in CRM + WhatsApp packs** | ✅ Yes | ❌ | ❌ (build it yourself) |
 | **AI + MCP built in** | ✅ Any model, your key | Paid add-ons | ✅ |
 | **Ecosystem maturity** | 🌱 Young — growing in public | Mature | Mature |
@@ -53,7 +53,7 @@ every claim below is checkable in this repo.*
 
 |  |  |
 |---|---|
-| 🪶 **Tiny & instant** | ~609 KB zip, **zero npm dependencies**, Node.js built-ins only. No Electron, no Chromium, no Redis, no PostgreSQL to install. |
+| 🪶 **Tiny & instant** | ~0.6 MB zip, **zero npm dependencies**, Node.js built-ins only. No Electron, no Chromium, no Redis, no PostgreSQL to install. |
 | 🔒 **Private by design** | Workflows, CRM leads, credentials and logs stay on your machine. Local mode makes **zero contact** with our servers. Secrets are AES-256-GCM encrypted and stripped from every export. |
 | ♾️ **Unlimited local runs** | No per-task, per-credit or per-execution bill. Run 10 or 10,000 workflows — the meter doesn't exist. |
 | 🧩 **384 templates, 29 industries** | Clinics, restaurants, ecommerce, agencies, real estate, WhatsApp commerce and 23 more — install a whole industry pack in one click. |
@@ -275,7 +275,7 @@ HTTPS URL to your machine.
 <summary><b>How is this different from n8n / Activepieces?</b></summary>
 
 They're mature and excellent, with bigger ecosystems today. SelfLinker is
-~609 KB with zero dependencies (vs hundreds of MB), double-click setup (vs
+~0.6 MB with zero dependencies (vs hundreds of MB), double-click setup (vs
 Docker/SSL/backups), and ships CRM + WhatsApp business packs built in.
 Import/export keeps you free to move either way.
 </details>
